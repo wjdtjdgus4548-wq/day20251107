@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "day20251107",
+			"Path": "..\\Source\\day20251107.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "day20251107Editor",
+			"Path": "..\\Source\\day20251107Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

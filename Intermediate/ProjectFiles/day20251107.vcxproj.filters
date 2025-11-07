@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\day20251107.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{F31BBDD1-B3E8-3BCC-9652-680E16935819}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\day20251107.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\day20251107Editor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\.editorconfig" />
+    <None Include="..\..\.vsconfig" />
+    <None Include="..\..\C++ 개요.txt" />
+    <None Include="..\..\shadertoolsconfig.json" />
+    <None Include="..\..\새 텍스트 문서.txt" />
+    <Filter Include="Config">
+      <UniqueIdentifier>{FA535FFB-25E1-3D20-B416-52F9BE21E06E}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\day20251107">
+      <UniqueIdentifier>{60A123B9-E811-34CD-AB0E-A5A23BFDBFE7}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\day20251107\day20251107.Build.cs">
+      <Filter>Source\day20251107</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\day20251107\day20251107.cpp">
+      <Filter>Source\day20251107</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\day20251107\day20251107.h">
+      <Filter>Source\day20251107</Filter>
+    </ClCompile>
+    <Filter Include="Source\day20251107\Private">
+      <UniqueIdentifier>{DA991B2B-7E5F-3E83-AFEB-79A69F605602}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\day20251107\Private\Test">
+      <UniqueIdentifier>{4F664F99-56C7-3FFF-BE8E-FED24BA4E464}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\day20251107\Private\Test\FloatingActor.cpp">
+      <Filter>Source\day20251107\Private\Test</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\day20251107\Private\Test\FloatingMyActor.cpp">
+      <Filter>Source\day20251107\Private\Test</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\day20251107\Private\Test\Test1.cpp">
+      <Filter>Source\day20251107\Private\Test</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\day20251107\Private\Test\Testactor.cpp">
+      <Filter>Source\day20251107\Private\Test</Filter>
+    </ClCompile>
+    <Filter Include="Source\day20251107\Public">
+      <UniqueIdentifier>{3507B7EA-8B76-34CD-9451-AABF7AE16C19}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\day20251107\Public\Test">
+      <UniqueIdentifier>{C98FDB92-1DE9-3CF4-9764-5D11152259BB}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\day20251107\Public\Test\FloatingActor.h">
+      <Filter>Source\day20251107\Public\Test</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\day20251107\Public\Test\FloatingMyActor.h">
+      <Filter>Source\day20251107\Public\Test</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\day20251107\Public\Test\Test1.h">
+      <Filter>Source\day20251107\Public\Test</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\day20251107\Public\Test\Testactor.h">
+      <Filter>Source\day20251107\Public\Test</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>
